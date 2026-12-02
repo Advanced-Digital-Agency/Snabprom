@@ -35,3 +35,6 @@ backend/data/
 *.njsproj
 *.sln
 *.sw?
+
+# Вложенный независимый репозиторий (не часть сайта)
+TenderSourcing/
