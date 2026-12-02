@@ -57,7 +57,7 @@ export function About() {
         <Reveal delay={0.12} className="lg:sticky lg:top-24">
           <div className="relative">
             <SmartImage
-              src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=1400&q=80"
+              src="/images/about.jpg"
               alt="Инженеры на промышленном объекте обсуждают поставку оборудования"
               className="aspect-[4/5] w-full object-cover"
             />

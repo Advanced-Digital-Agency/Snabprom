@@ -69,7 +69,7 @@ export const directions: readonly Direction[] = [
     description:
       'Комплектное оборудование для добычи и первичной переработки: дробильные и сортировочные комплексы, мельницы, скребковые и шнековые транспортёры, оборудование карьерных узлов.',
     image:
-      'https://images.unsplash.com/photo-1579389083078-4e7018379f7e?auto=format&fit=crop&w=1400&q=80',
+      '/images/mining.jpg',
     imageAlt: 'Горнодобывающая техника на карьере',
   },
   {
@@ -78,7 +78,7 @@ export const directions: readonly Direction[] = [
     description:
       'Подбор и поставка запасных частей, узлов и расходных материалов к промышленному оборудованию — как по чертежам и образцам заказчика, так и по параметрам узла.',
     image:
-      'https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=1400&q=80',
+      '/images/components.jpg',
     imageAlt: 'Промышленные комплектующие на производстве',
   },
   {
@@ -87,7 +87,7 @@ export const directions: readonly Direction[] = [
     description:
       'Гидронасосы, гидрораспределители, гидроцилиндры, гидромашины, трубопроводная арматура и элементы гидросистем для стационарных и мобильных машин.',
     image:
-      'https://images.unsplash.com/photo-1553413077-190dd305871c?auto=format&fit=crop&w=1400&q=80',
+      '/images/hydraulics.jpg',
     imageAlt: 'Гидравлическое оборудование',
   },
   {
@@ -96,7 +96,7 @@ export const directions: readonly Direction[] = [
     description:
       'Ленточные конвейеры, приводные и натяжные станции, откатки, бункеры, vibratingные сита и сопутствующие элементы для непрерывных транспортных систем.',
     image:
-      'https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1400&q=80',
+      '/images/conveyors.jpg',
     imageAlt: 'Конвейерная линия на промышленном объекте',
   },
   {
@@ -105,7 +105,7 @@ export const directions: readonly Direction[] = [
     description:
       'Приточные и вытяжные установки, осевые и центробежные вентиляторы, воздуховоды и узлы управления для проветривания производственных и подземных объектов.',
     image:
-      'https://images.unsplash.com/photo-1565043666747-69f6646db940?auto=format&fit=crop&w=1400&q=80',
+      '/images/ventilation.jpg',
     imageAlt: 'Вентиляционное оборудование на производстве',
   },
   {
@@ -114,7 +114,7 @@ export const directions: readonly Direction[] = [
     description:
       'Изготовление нестандартных металлоконструкций, платформ, эстакад, каркасов и специального оборудования по чертежам и техническим условиям заказчика.',
     image:
-      'https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1400&q=80',
+      '/images/structures.jpg',
     imageAlt: 'Сварка металлоконструкций',
   },
 ] as const;

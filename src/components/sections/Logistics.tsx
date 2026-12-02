@@ -41,7 +41,7 @@ export function Logistics() {
         <Reveal delay={0.1} className="lg:pt-16">
           <div className="relative">
             <SmartImage
-              src="https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?auto=format&fit=crop&w=1400&q=80"
+              src="/images/logistics.jpg"
               alt="Контейнеровоз в порту — международная логистика поставок"
               className="aspect-[4/3] w-full object-cover"
             />

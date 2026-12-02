@@ -17,7 +17,7 @@ export function Hero() {
       {/* Фоновое изображение промышленного объекта */}
       <div className="absolute inset-0" aria-hidden>
         <SmartImage
-          src="https://images.unsplash.com/photo-1516937941344-00b4e0337589?auto=format&fit=crop&w=2000&q=80"
+          src="/images/hero.jpg"
           alt=""
           className="size-full object-cover object-center opacity-30 grayscale-[0.35]"
         />
