@@ -23,12 +23,6 @@ export interface Service {
   readonly icon: 'search' | 'clipboard-check' | 'shield-check' | 'ship' | 'truck' | 'wrench';
 }
 
-export interface ProcessStep {
-  readonly index: string;
-  readonly title: string;
-  readonly description: string;
-}
-
 export interface Advantage {
   readonly title: string;
   readonly description: string;
@@ -58,7 +52,6 @@ export const navigation: readonly NavItem[] = [
   { label: 'О компании', href: '#about' },
   { label: 'Направления поставок', href: '#directions' },
   { label: 'Наши услуги', href: '#services' },
-  { label: 'Как мы работаем', href: '#process' },
   { label: 'Контакты', href: '#request' },
 ] as const;
 
@@ -161,45 +154,6 @@ export const services: readonly Service[] = [
     description:
       'Организуем пусконаладку и ввод оборудования в эксплуатацию с привлечением профильных специалистов.',
     icon: 'wrench',
-  },
-] as const;
-
-export const processSteps: readonly ProcessStep[] = [
-  {
-    index: '01',
-    title: 'Запрос и постановка задачи',
-    description:
-      'Принимаем техническое задание, спецификацию или описание задачи. Уточняем параметры, объёмы и условия поставки.',
-  },
-  {
-    index: '02',
-    title: 'Подбор производителя',
-    description:
-      'Ищем и проверяем заводы в Китае, формируем перечень вариантов с характеристиками и условиями.',
-  },
-  {
-    index: '03',
-    title: 'Техническое согласование',
-    description:
-      'Согласовываем спецификацию с заказчиком и с заводом-изготовителем, фиксируем комплектность и требования.',
-  },
-  {
-    index: '04',
-    title: 'Производство и контроль качества',
-    description:
-      'Контролируем сроки производства, соответствие продукции спецификации и проводим проверку перед отгрузкой.',
-  },
-  {
-    index: '05',
-    title: 'Логистика и поставка',
-    description:
-      'Организуем перевозку на согласованных условиях (EXW / CIF / DDP), оформляем документы и доставляем на объект.',
-  },
-  {
-    index: '06',
-    title: 'Пусконаладка и ввод в эксплуатацию',
-    description:
-      'Обеспечиваем монтаж, пусконаладку и запуск оборудования в работу на площадке заказчика.',
   },
 ] as const;
 

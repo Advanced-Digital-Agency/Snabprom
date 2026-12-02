@@ -47,7 +47,7 @@ export function Contacts() {
         lead="Позвоните, напишите или заезжайте в офис — обсудим задачу и подберём решение по поставке."
       />
 
-      <div className="mt-14 grid gap-10 lg:grid-cols-2">
+      <div className="mt-14">
         {/* Контактные карточки */}
         <div className="grid gap-px border border-steel-200 bg-steel-200 sm:grid-cols-2">
           {contactItems.map((item, i) => {
@@ -84,25 +84,6 @@ export function Contacts() {
             );
           })}
         </div>
-
-        {/* Карта офиса — OpenStreetMap (без API-ключей) */}
-        <Reveal delay={0.1}>
-          <div className="relative h-full min-h-[320px] overflow-hidden border border-steel-200 bg-steel-100">
-            <iframe
-              title="Расположение офиса ТОО «СнабПромТехМонтаж» на карте"
-              src="https://www.openstreetmap.org/export/embed.html?bbox=82.55%2C50.70%2C82.65%2C50.75&layer=mapnik&marker=50.725%2C82.600"
-              loading="lazy"
-              referrerPolicy="no-referrer-when-downgrade"
-              className="absolute inset-0 size-full grayscale-[0.3]"
-            />
-            <div className="pointer-events-none absolute right-4 bottom-4 left-4 bg-graphite-900/92 px-5 py-4">
-              <p className="text-[12px] font-semibold tracking-[0.16em] text-copper-400 uppercase">
-                Офис в Усть-Каменогорске
-              </p>
-              <p className="mt-1.5 text-[14.5px] text-white">{siteConfig.address}</p>
-            </div>
-          </div>
-        </Reveal>
       </div>
     </Section>
   );

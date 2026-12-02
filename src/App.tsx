@@ -4,7 +4,6 @@ import { Hero } from '@/components/sections/Hero';
 import { About } from '@/components/sections/About';
 import { Directions } from '@/components/sections/Directions';
 import { Services } from '@/components/sections/Services';
-import { Process } from '@/components/sections/Process';
 import { Logistics } from '@/components/sections/Logistics';
 import { Advantages } from '@/components/sections/Advantages';
 import { RequestSection } from '@/components/sections/RequestSection';
@@ -28,7 +27,6 @@ export default function App() {
         <About />
         <Directions />
         <Services />
-        <Process />
         <Logistics />
         <Advantages />
         <RequestSection />
